@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Aurora — cafés especiais, doces artesanais e momentos feitos para desacelerar.">
+  <meta name="theme-color" content="#30251f">
+  <title>Café Aurora | Café, afeto e pausa</title>
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Café Aurora - página inicial">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-name">café <strong>aurora</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false"
+        aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Nossa história</a>
+        <a href="#visite">Como chegar</a>
+        <a class="nav-contact" href="#contato">Fale com a gente <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO: primeira apresentação do café -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span aria-hidden="true">✳</span> CAFÉ • AFETO • PAUSA</p>
+          <h1>Seu momento,<br><em>com mais sabor.</em></h1>
+          <p class="hero-description">
+            Um cantinho acolhedor para apreciar cafés especiais, doces artesanais
+            e aproveitar o melhor das pequenas pausas do dia.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#cardapio">Explorar cardápio <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#visite">Venha nos visitar <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note">FEITO COM CALMA, SERVIDO COM CARINHO.</p>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85"
+            alt="Xícara de café sendo preparada em uma cafeteria"
+            fetchpriority="high">
+          <div class="image-caption">
+            <span>UM BOM CAFÉ MUDA O DIA.</span>
+            <span aria-hidden="true">✳</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section class="highlights" aria-label="Diferenciais do Café Aurora">
+      <div class="container highlights-grid">
+        <article class="highlight">
+          <span class="highlight-icon" aria-hidden="true">☕</span>
+          <div><h2>Café especial</h2><p>Grãos selecionados e muito cuidado no preparo.</p></div>
+        </article>
+        <article class="highlight">
+          <span class="highlight-icon" aria-hidden="true">♡</span>
+          <div><h2>Feito com carinho</h2><p>Receitas artesanais para deixar o dia mais gostoso.</p></div>
+        </article>
+        <article class="highlight">
+          <span class="highlight-icon" aria-hidden="true">⌂</span>
+          <div><h2>Ambiente acolhedor</h2><p>Um espaço gostoso para encontrar, conversar e relaxar.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO: itens e preços demonstrativos -->
+    <section class="section menu-section" id="cardapio">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">UM CONVITE PARA SABOREAR</p>
+            <h2>Do primeiro gole<br><em>à última mordida.</em></h2>
+          </div>
+          <p class="section-intro">
+            Escolha seu favorito. Nosso cardápio reúne bebidas preparadas na hora
+            e acompanhamentos para todos os momentos.
+          </p>
+        </div>
+
+        <div class="menu-tabs" aria-label="Categorias do cardápio">
+          <a href="#cafes">Cafés</a>
+          <a href="#bebidas">Outras bebidas</a>
+          <a href="#doces">Doces & acompanhamentos</a>
+        </div>
+
+        <div class="menu-layout">
+          <section class="menu-category" id="cafes">
+            <div class="category-heading"><h3>Clássicos da casa</h3><span>01 / CAFÉS</span></div>
+            <article class="menu-item">
+              <div><h4>Espresso</h4><p>Intenso, encorpado e extraído na hora.</p></div>
+              <span class="price">R$ 8,00</span>
+            </article>
+            <article class="menu-item">
+              <div><h4>Cappuccino</h4><p>Espresso, leite vaporizado e uma camada cremosa.</p></div>
+              <span class="price">R$ 14,00</span>
+            </article>
+            <article class="menu-item">
+              <div><h4>Latte</h4><p>Espresso suave com leite vaporizado.</p></div>
+              <span class="price">R$ 13,00</span>
+            </article>
+            <article class="menu-item">
+              <div><h4>Mocha</h4><p>A combinação de café, chocolate e leite.</p></div>
+              <span class="price">R$ 16,00</span>
+            </article>
+          </section>
+
+          <section class="menu-category" id="bebidas">
+            <div class="category-heading"><h3>Para refrescar</h3><span>02 / BEBIDAS</span></div>
+            <article class="menu-item">
+              <div><h4>Cold brew</h4><p>Café extraído a frio, leve e refrescante.</p></div>
+              <span class="price">R$ 15,00</span>
+            </article>
+            <article class="menu-item">
+              <div><h4>Chocolate quente</h4><p>Chocolate cremoso com toque de canela.</p></div>
+              <span class="price">R$ 14,00</span>
+            </article>
+            <article class="menu-item">
+              <div><h4>Chá da estação</h4><p>Infusão aromática servida quente ou gelada.</p></div>
+              <span class="price">R$ 10,00</span>
+            </article>
+          </section>
+        </div>
+
+        <section class="menu-category sweets" id="doces">
+          <div class="category-heading"><h3>Algo para acompanhar</h3><span>03 / DOCES & ACOMPANHAMENTOS</span></div>
+          <div class="sweets-grid">
+            <article class="sweet-card">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Fatia de bolo de chocolate" loading="lazy">
+              <div><h4>Bolo do dia</h4><p>Consulte o sabor disponível no balcão.</p><span class="price">A partir de R$ 12,00</span></div>
+            </article>
+            <article class="sweet-card">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Croissant artesanal dourado" loading="lazy">
+              <div><h4>Croissant</h4><p>Massa folhada, leve e amanteigada.</p><span class="price">R$ 13,00</span></div>
+            </article>
+            <article class="sweet-card">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="Sobremesa cremosa servida em uma taça" loading="lazy">
+              <div><h4>Doce da casa</h4><p>Uma receita especial para adoçar sua pausa.</p><span class="price">R$ 14,00</span></div>
+            </article>
+          </div>
+        </section>
+        <p class="menu-disclaimer">Cardápio e valores ilustrativos para este projeto demonstrativo. Confirme os itens e preços antes de publicar.</p>
+      </div>
+    </section>
+
+    <!-- SOBRE E FOTOS -->
+    <section class="section story-section" id="sobre">
+      <div class="container story-grid">
+        <div class="story-photo">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85"
+            alt="Interior aconchegante de uma cafeteria" loading="lazy">
+          <span class="photo-stamp">UM LUGAR<br>PARA FICAR.</span>
+        </div>
+        <div class="story-content">
+          <p class="eyebrow">MAIS DO QUE UMA XÍCARA</p>
+          <h2>Uma pausa que<br><em>faz bem.</em></h2>
+          <p>
+            O Café Aurora nasceu da vontade de criar um lugar onde o tempo passa
+            um pouquinho mais devagar. Um espaço para começar a manhã, encontrar
+            alguém querido ou simplesmente aproveitar um bom café.
+          </p>
+          <p>
+            Acreditamos nos detalhes: no aroma que recebe você, no cuidado de cada
+            preparo e na alegria de servir algo feito com carinho.
+          </p>
+          <a class="text-link" href="#visite">Conheça nosso espaço <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="container gallery">
+        <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Café servido em uma xícara sobre a mesa" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=80" alt="Mesas e decoração de uma cafeteria" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Café espresso recém-preparado" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO: substituir os dados fictícios antes de publicar -->
+    <section class="section visit-section" id="visite">
+      <div class="container visit-grid">
+        <div class="visit-content">
+          <p class="eyebrow">VAI SER UM PRAZER RECEBER VOCÊ</p>
+          <h2>Encontre seu<br><em>cantinho favorito.</em></h2>
+          <div class="info-row"><span class="info-icon" aria-hidden="true">⌖</span><div><h3>Endereço</h3><p>Rua das Acácias, 245 – Jardim Aurora<br>Curitiba – PR<br>Telefone: (41) 90000-0000</p></div></div>
+          <div class="info-row"><span class="info-icon" aria-hidden="true">◷</span><div><h3>Horário de funcionamento</h3><p>Segunda a sexta: 8h às 19h<br>Sábado e domingo: 9h às 18h</p></div></div>
+          <a class="button button-primary" href="#contato">Falar com o café <span aria-hidden="true">↗</span></a>
+        </div>
+        <iframe title="Mapa com localização ilustrativa do Café Aurora" src="https://maps.google.com/maps?q=-25.4284,-49.2733&z=16&output=embed" style="width:100%;height:100%;min-height:26rem;border:0" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact-section" id="contato">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow eyebrow-light">SEU PRÓXIMO CAFÉ ESTÁ ESPERANDO</p>
+          <h2>Vamos marcar<br><em>uma pausa?</em></h2>
+          <p>Ficou com alguma dúvida ou quer saber mais sobre o cardápio? Mande uma mensagem.</p>
+        </div>
+        <div class="contact-actions">
+          <!-- Número fictício: substitua pelo WhatsApp real antes de publicar. -->
+          <a class="button button-light" href="https://wa.me/5541900000000" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="contact-email" href="mailto:contato@cafeaurora.com.br">contato@cafeaurora.com.br</a>
+          <p class="contact-placeholder-note">Endereço, telefone e contato fictícios: atualizar antes de colocar o site no ar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">✳</span><span class="brand-name">café <strong>aurora</strong></span></a>
+      <p>CAFÉ • AFETO • PAUSA</p>
+      <a href="#inicio" class="back-top">VOLTAR AO TOPO ↑</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="ano">2026</span> Café Aurora. Projeto demonstrativo.</span>
+      <span>FEITO COM CARINHO, DO PRIMEIRO CLIQUE AO ÚLTIMO GOLE.</span>
+    </div>
+  </footer>
+</body>
+</html>
